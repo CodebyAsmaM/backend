@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+#calendar {
+    max-width: 900px;
+    margin: 40px auto;
+    margin-top: 50px;
+    max-width: 90%;
+    margin: 40px auto;
+    padding: 20px;
+    border: 2px solid maroon; /* 🔴 Maroon Border */
+    border-radius: 10px;       /* 🔄 Rounded Corners */
+    box-shadow: 0 4px 15px rgba(78, 74, 74, 0.3); /* 🌟 Soft Shadow */
+    background-color: white;   /* ✅ Optional: white background */
+
+}
+  /* Table style */
+  table.deadline {
+    width: 90%;
+    margin-left: 5%;
+    margin-bottom: 30px;
+    border-collapse: collapse;
+  
+}
+
+/* Header cells and regular cells */
+table.deadline th, 
+table.deadline td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+/* Header row */
+table.deadline th {
+    background-color: maroon;
+    color: #ffff;
+}
+
+/* All rows */
+table.deadline tr {
+    background-color: #f9f9f9;
+}
+.deadline-link {
+    color: #007BFF;
+    cursor: pointer;
+}
+.deadline-link:hover {
+    text-decoration: underline;
+}

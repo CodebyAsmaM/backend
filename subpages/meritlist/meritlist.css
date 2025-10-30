@@ -1,0 +1,66 @@
+h2 {
+    color: rgb(92, 9, 9);
+    font-family: "Inria Serif", serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+h5 {
+    color: rgb(107, 100, 100);
+    font-family: "Inria Serif", serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+.container {
+    margin: 50px;
+}
+.box {
+    background: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    width: 90%;
+    margin: 20px;
+}
+table.merit {
+    margin-bottom: 60px;
+    width: 100%;
+    /* border-collapse: collapse; */
+    background: white;
+}
+table.merit  th, 
+table.merit td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+table.merit th {
+    background-color: maroon;
+    color: white;
+}
+.btn {
+    background-color: maroon;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    
+}
+.dropdown {
+    display: none;
+    position: absolute;
+    background-color:  white;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    border: 2px solid maroon;
+}
+.dropdown a {
+    display: block;
+    color: maroon;
+    padding: 5px;
+    text-decoration: none;
+}
+.dropdown a:hover {
+    background-color: maroon;
+    color: white;
+}

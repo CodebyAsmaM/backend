@@ -1,0 +1,51 @@
+ /* ----------------------- Style for Subheading ----------------------- */
+ .subheading {
+    font-weight: normal;
+}
+
+/* ------------------------ Label Styling --------------------------- */
+label {
+    font-weight: bold;
+    display: block;
+    /* Ensures labels take up a whole line */
+    margin: 10px;
+}
+
+/* ---------------------- Input & Textarea Styling ------------------ */
+input,
+textarea {
+    width: 96%;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* -------------------- File Upload Section Styling ------------------ */
+.file-upload {
+    border: 2px dashed #ccc;
+    text-align: center;
+    /* Centers the text inside the upload box */
+    padding: 20px;
+    margin: 10px;
+    color: #666;
+    width: 96%;
+}
+
+/* ---------------------- Submit Button Styling --------------------- */
+.submit-btn {
+    background-color: teal;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    float: right;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-size: 1.2rem;
+}
+
+/* ------------------- Hover Effect for Submit Button ----------------- */
+.submit-btn:hover {
+    background-color: darkcyan;
+}

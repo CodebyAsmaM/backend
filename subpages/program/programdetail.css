@@ -1,0 +1,87 @@
+
+
+
+
+
+h2 {
+    color: rgb(92, 9, 9);
+    font-family: "Inria Serif", serif;
+    font-size: 20px;
+    font-weight: bold;
+    
+}
+
+h5 {
+    color: rgb(107, 100, 100);
+    font-family: "Inria Serif", serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.container {
+    margin: 50px;
+}
+
+.box {
+    background: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    width: 90%;
+    margin: 20px;
+}
+
+.box1 {
+    background: #fff;
+    border-radius: 5px;
+    padding-left: 20px;
+    border: 1px solid gray;
+    width: 90%;
+    margin: 20px;
+}
+
+.eligibility-container {
+    display: flex;
+}
+
+.eligibility-section {
+    width: 47%;
+}
+
+.eligibility-box {
+    padding-left: 15px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    margin-left: 15px;
+}
+
+.download-box {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.download-icon {
+    width: 60px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.download-link {
+    text-decoration: none;
+    color: #800000;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.download-link:hover {
+    text-decoration: underline;
+}
+
+/* .link{
+    margin-left: -20px; 
+} */

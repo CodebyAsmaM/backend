@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+
+
+/*---------------------------------Header Section----------------------*/
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    color: white;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
+      url("images/fgwahwomen.jpg") center/cover no-repeat;
+  }
+
+  .header h1 {
+    font-size: 3rem; /* Responsive font size */
+    font-family: 'Courier New', Courier, monospace;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+    animation: typing 8s steps(52) forwards;
+  }
+
+  @keyframes typing {
+    from { width: 0 }
+    to { width: 52ch; } /* PROGRAMS = 8 letters + small margin */
+  }
+    
+.card-container {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(300px, 1fr));
+    gap: 3vw;
+    width: 90vw;
+    padding: 2vh;
+    margin: 50px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    min-height: 50vh;
+}
+
+.card img {
+    width: 100%;
+    height: 35vh;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+  .card-container {
+    display: grid !important;              /* grid force */
+    grid-template-columns: 1fr !important; /* single column */
+    width: 100% !important;                /* full screen */
+    margin: 0 auto !important;             /* center */
+    padding: 10px !important;              /* safe padding */
+    gap: 20px !important;                  /* gap maintain */
+  }
+
+  .card {
+    width: 100% !important;                /* card full width */
+    min-height: auto !important;
+  }
+
+  .card img {
+    width: 100% !important;
+    height: 200px !important;
+    object-fit: cover !important;
+  }
+}
+
+.card-content {
+    padding: 2vh;
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card h2 {
+    font-size: 1.3em;
+    margin: 0;
+}
+
+.card p {
+    font-size: 1em;
+    color: #555;
+    text-align: justify;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+/*---------------------------------Button--------------------------------*/
+.card button {
+    background-color: #800000;
+    color: white;
+    padding: 1.5vh;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+    width: 100%;
+    border-radius: 5px;
+    margin: 7px;
+}
+
+.card button:hover {
+    background-color: #600000;
+}
